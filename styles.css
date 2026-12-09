@@ -1,9 +1,10 @@
 :root {
-  --paper: #eef1f3;
-  --ink: #1c2228;
-  --muted: #6b7580;
-  --rule: #d3d9df;
-  --accent: #2450b8;
+  color-scheme: dark;
+  --paper: #1a2027;
+  --ink: #e8ecef;
+  --muted: #8c96a1;
+  --rule: #333c46;
+  --accent: #7ea6ff;
   --font: "Familjen Grotesk", "Segoe UI", system-ui, sans-serif;
 }
 
