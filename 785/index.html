@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f6f8">
+<title>785mm – Symulator Kolei</title>
+<meta name="description" content="785mm to symulator kolei na własnym silniku TEngine: fizyka składu, SM42 i stacje budowane z danych OpenStreetMap.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/785/785.css">
+</head>
+<body>
+<nav class="wrap bar" aria-label="Strona gry">
+  <a class="logo" href="/785">785mm</a>
+  <a href="#stacje">Stacje</a>
+  <a href="#symulacja">Symulacja</a>
+  <a href="#postep">Postęp prac</a>
+  <a href="#film">Film</a>
+  <a class="home" href="/">hoppe.org.pl</a>
+</nav>
+
+<header class="wrap hero">
+  <h1>Symulator kolei budowany od zera</h1>
+  <div>
+    <p>785mm to gra na własnym silniku TEngine, napisanym w C++ i OpenGL. Tworzę ją sam. Jest w trakcie prac.</p>
+    <p class="actions"><a class="button" href="#film">Obejrzyj film</a> <a class="button plain" href="https://github.com/MXNGM/new785">Kod na GitHubie</a></p>
+  </div>
+</header>
+
+<figure class="wrap shot">
+  <img src="/785/stacja.jpg" width="1305" height="883" alt="Widok z gry: szeroki układ torowy stacji z peronami i budynkami">
+  <figcaption>Zrzut z wczesnej wersji gry. Dane mapy © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</figcaption>
+</figure>
+
+<main>
+  <section class="plans" id="stacje">
+    <div class="wrap">
+      <div class="head">
+        <h2>Stacje z prawdziwych map</h2>
+        <p>Układ torów powstaje z danych OpenStreetMap. Poniżej plany narysowane z tych samych plików, które wczytuje gra.</p>
+      </div>
+      <div class="tabs">
+        <button type="button" aria-pressed="true" data-plan="czestochowa_osobowa" data-km="29,5" data-sw="97">Częstochowa Osobowa</button>
+        <button type="button" aria-pressed="false" data-plan="wroclaw_glowny" data-km="81,8" data-sw="253">Wrocław Główny</button>
+        <button type="button" aria-pressed="false" data-plan="bedzin" data-km="13,6" data-sw="26">Będzin</button>
+        <button type="button" aria-pressed="false" data-plan="dabrowa_gornicza" data-km="15,3" data-sw="44">Dąbrowa Górnicza</button>
+      </div>
+      <img id="plan" src="/785/plany/czestochowa_osobowa.svg" width="1300" height="500" alt="Plan torów: Częstochowa Osobowa">
+      <p class="legend" role="status"><span><b id="km">29,5</b> km toru w pliku stacji</span> <span><i></i><b id="sw">97</b> zwrotnic</span></p>
+      <p class="credit">Fragment układu. © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL.</p>
+    </div>
+  </section>
+
+  <section class="wrap sim" id="symulacja">
+    <div>
+      <h2>Co liczy symulacja</h2>
+      <dl>
+        <dt>Skład</dt>
+        <dd>Każdy wagon osobno, z luzem w sprzęgach, pracą zderzaków i oporami toru.</dd>
+        <dt>Hamulec</dt>
+        <dd>Pneumatyka z przewodem głównym i zbiornikami. Hamowanie dociera na koniec składu z opóźnieniem.</dd>
+        <dt>Lokomotywa</dt>
+        <dd>Rozruch silnika, paliwo, chłodzenie i sprężarka. Przegrzanie lub przeciążenie ją wyłącza.</dd>
+        <dt>Tor</dt>
+        <dd>Zwrotnice, pochylenia i przechyłka w łukach, układane w edytorze torów.</dd>
+      </dl>
+    </div>
+    <table>
+      <caption>SM42 w grze</caption>
+      <tr><th scope="row">Masa</th><td>74 t</td></tr>
+      <tr><th scope="row">Siła rozruchowa</th><td>245 kN</td></tr>
+      <tr><th scope="row">Prędkość maksymalna</th><td>90 km/h</td></tr>
+      <tr><th scope="row">Pozycje nastawnika</th><td>11</td></tr>
+      <tr><th scope="row">Obroty silnika</th><td>496–1000 /min</td></tr>
+      <tr><th scope="row">Rozstaw toru</th><td>1435 mm</td></tr>
+    </table>
+  </section>
+
+  <section class="wrap progress" id="postep">
+    <h2>Postęp prac</h2>
+    <div class="cols">
+      <div class="done">
+        <h3>Gotowe</h3>
+        <ul><li>Silnik i renderer</li><li>Tory i edytor torów</li><li>Dynamika pociągów</li><li>SM42 i węglarki na torze 1435 mm</li></ul>
+      </div>
+      <div class="now">
+        <h3>W trakcie</h3>
+        <ul><li>Launcher i składanie składów</li><li>Generator stacji z OpenStreetMap</li><li>Edytor jako osobny program</li></ul>
+      </div>
+      <div>
+        <h3>W planach</h3>
+        <ul><li>Świat łączony ze stacji</li><li>Kabina i chodzenie</li><li>Sterowanie ruchem</li><li>Dźwięk i multiplayer</li><li>Tor wąski 785 mm, od którego pochodzi nazwa</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap film" id="film">
+    <h2>Film z gry</h2>
+    <iframe src="https://www.youtube-nocookie.com/embed/3ksrBL9AaJY" title="785mm – film z gry" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
+  </section>
+</main>
+
+<footer class="wrap end">
+  <span>785mm – Symulator Kolei</span>
+  <a href="https://github.com/MXNGM/new785">GitHub</a>
+  <a href="https://youtu.be/3ksrBL9AaJY">YouTube</a>
+  <a href="/">hoppe.org.pl</a>
+</footer>
+
+<script>
+const tabs = document.querySelectorAll('[data-plan]');
+tabs.forEach(tab => tab.addEventListener('click', () => {
+  tabs.forEach(t => t.setAttribute('aria-pressed', t === tab));
+  const plan = document.getElementById('plan');
+  plan.src = '/785/plany/' + tab.dataset.plan + '.svg';
+  plan.alt = 'Plan torów: ' + tab.textContent;
+  document.getElementById('km').textContent = tab.dataset.km;
+  document.getElementById('sw').textContent = tab.dataset.sw;
+}));
+</script>
+</body>
+</html>
