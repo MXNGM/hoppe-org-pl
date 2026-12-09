@@ -1,4 +1,4 @@
 # hoppe.org.pl
 
-Strona główna z linkami do projektów: QC Studio, CS2 Armory i SMK Łazy.
+Strona główna: hoppsystems i lista projektów (QC Studio, CS2 Armory, SMK Łazy).
 Statyczny HTML i CSS, wdrażany na Vercelu.
