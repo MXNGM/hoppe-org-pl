@@ -12,10 +12,10 @@
 <body>
 <nav class="wrap bar" aria-label="Strona gry">
   <a class="logo" href="/785">785mm</a>
+  <a href="#zrzuty">Zrzuty</a>
   <a href="#stacje">Stacje</a>
   <a href="#symulacja">Symulacja</a>
   <a href="#postep">Postęp prac</a>
-  <a href="#film">Film</a>
   <a class="home" href="/">hoppe.org.pl</a>
 </nav>
 
@@ -23,16 +23,26 @@
   <h1>Symulator kolei budowany od zera</h1>
   <div>
     <p>785mm to gra na własnym silniku TEngine, napisanym w C++ i OpenGL. Tworzę ją sam. Jest w trakcie prac.</p>
-    <p class="actions"><a class="button" href="#film">Obejrzyj film</a> <a class="button plain" href="https://github.com/MXNGM/new785">Kod na GitHubie</a></p>
+    <p class="actions"><a class="button" href="#zrzuty">Zobacz zrzuty</a> <a class="button plain" href="https://github.com/MXNGM/new785">Kod na GitHubie</a></p>
   </div>
 </header>
 
 <figure class="wrap shot">
-  <img src="/785/stacja.jpg" width="1305" height="883" alt="Widok z gry: szeroki układ torowy stacji z peronami i budynkami">
+  <img src="/785/zdjecia/miasto.jpg" width="1920" height="1010" alt="Widok z gry: miasto i rozległy układ torowy z peronami">
   <figcaption>Zrzut z wczesnej wersji gry. Dane mapy © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>.</figcaption>
 </figure>
 
 <main>
+  <section class="wrap gallery" id="zrzuty">
+    <h2>Zrzuty z gry</h2>
+    <div class="grid">
+      <a href="/785/zdjecia/perony.jpg"><img src="/785/zdjecia/perony.jpg" width="1272" height="862" alt="Perony i łuki torów pod słońce" loading="lazy"></a>
+      <a href="/785/zdjecia/tory.jpg"><img src="/785/zdjecia/tory.jpg" width="1920" height="1006" alt="Tory z bliska, wśród drzew i budynków" loading="lazy"></a>
+      <a href="/785/zdjecia/panorama.jpg"><img src="/785/zdjecia/panorama.jpg" width="1920" height="1011" alt="Panorama stacji i miasta" loading="lazy"></a>
+      <a href="/785/zdjecia/z-gory.jpg"><img src="/785/zdjecia/z-gory.jpg" width="1920" height="1012" alt="Stacja i miasto widziane z góry" loading="lazy"></a>
+    </div>
+  </section>
+
   <section class="plans" id="stacje">
     <div class="wrap">
       <div class="head">
@@ -84,17 +94,11 @@
       </div>
     </div>
   </section>
-
-  <section class="wrap film" id="film">
-    <h2>Film z gry</h2>
-    <iframe src="https://www.youtube-nocookie.com/embed/3ksrBL9AaJY" title="785mm – film z gry" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>
-  </section>
 </main>
 
 <footer class="wrap end">
   <span>785mm – Symulator Kolei</span>
   <a href="https://github.com/MXNGM/new785">GitHub</a>
-  <a href="https://youtu.be/3ksrBL9AaJY">YouTube</a>
   <a href="/">hoppe.org.pl</a>
 </footer>
 
