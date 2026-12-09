@@ -33,16 +33,11 @@ figcaption, .credit { margin-top: 0.6rem; color: var(--steel); font-size: 0.875r
 .legend { display: flex; flex-wrap: wrap; gap: 0.5rem 2.5rem; margin: 0; }
 .legend i { display: inline-block; width: 0.6rem; height: 0.6rem; margin-right: 0.5rem; border-radius: 50%; background: var(--amber); }
 .plans .credit, .plans .credit a { color: #97abce; }
-.sim { display: grid; grid-template-columns: 1.4fr 1fr; gap: 4rem; align-items: start; padding-block: 5rem; }
-dl { display: grid; grid-template-columns: 8.5rem 1fr; margin: 0; }
+.sim { padding-block: 5rem; }
+dl { display: grid; grid-template-columns: 8.5rem 1fr 8.5rem 1fr; column-gap: 1.5rem; margin: 0; }
 dt, dd { margin: 0; padding-block: 1rem; border-top: 1px solid var(--rule); }
 dt { font-weight: 700; }
 dd { color: var(--steel); }
-table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 8px; box-shadow: 0 0 0 1px var(--rule); }
-caption { padding: 0 0 1rem; text-align: left; font-size: 1.25rem; font-weight: 700; }
-th, td { padding: 0.8rem 1.25rem; border-bottom: 1px solid var(--rule); font-weight: 400; text-align: left; }
-tr:last-child > * { border-bottom: 0; }
-td { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
 .progress { padding-bottom: 5rem; }
 .cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 1.5rem; }
 .cols > div { border-top: 6px solid var(--rule); }
@@ -55,5 +50,5 @@ td { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
 iframe { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 8px; background: var(--navy); }
 .end { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; padding-block: 2rem; border-top: 1px solid var(--rule); }
 .end span { margin-right: auto; color: var(--steel); }
-@media (max-width: 800px) { .hero, .head, .sim, .cols { grid-template-columns: 1fr; gap: 1.5rem; } dl { grid-template-columns: 1fr; } dd { border: 0; padding-top: 0; } dt { padding-bottom: 0.25rem; } }
+@media (max-width: 800px) { .hero, .head, .cols { grid-template-columns: 1fr; gap: 1.5rem; } dl { grid-template-columns: 1fr; } dd { border: 0; padding-top: 0; } dt { padding-bottom: 0.25rem; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
