@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#223a5c">
+<title>Aktualności – 785mm</title>
+<meta name="description" content="Najnowsze wiadomości o grze 785mm.">
+<link rel="icon" href="/styles/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles/785.css">
+</head>
+<body>
+<div id="page">
+<header class="top"><div><h1>785mm</h1><p>Aktualności z prac nad grą</p></div></header>
+<nav class="nav" aria-label="Strona gry"><a href="/785/o-grze">O grze</a><a href="/785/dla-betatesterow">Dla betatesterów</a><a href="/785/help">Pomoc</a><a href="/785/aktualnosci" aria-current="page">Aktualności</a><a href="/785/mapa">Mapa</a><a href="/785/zrzuty">Zrzuty</a><a href="/785/postep">Postęp prac</a><a href="/785/changelog">Changelog</a><a class="home" href="/">hoppe.org.pl</a></nav>
+<div class="cols">
+<main>
+<section class="box">
+<h2>Aktualności</h2>
+<div class="in">
+<div class="post">
+<h3>v1.0.0: wielkie mapy i dalekie widoki</h3>
+<p class="meta">16.12.2026</p>
+<div class="shots"><a href="/assets/785/zdjecia/changelog/swiat-z-gory-1.webp"><img src="/assets/785/zdjecia/changelog/swiat-z-gory-1.webp" alt="Świat z góry: tor, miasto i lasy po horyzont" loading="lazy"></a><a href="/assets/785/zdjecia/changelog/swiat-z-gory-2.webp"><img src="/assets/785/zdjecia/changelog/swiat-z-gory-2.webp" alt="Węzeł Łazy z góry" loading="lazy"></a><a href="/assets/785/zdjecia/changelog/kabina-sm42.webp"><img src="/assets/785/zdjecia/changelog/kabina-sm42.webp" alt="Kabina SM42 w czasie jazdy" loading="lazy"></a></div>
+<ul>
+<li>Węzeł Łazy renderuje się w 60 FPS przy zasięgu drzew 4 km. Wczytywanie ogromnych map nie trwa już wieczność.</li>
+<li>Mapa pocięta na kawałki 1×1 km z uproszczonymi wersjami w oddali: widać całą okolicę naraz.</li>
+<li>Wczytywanie w tle za ekranem ładowania; tory, sceneria i drzewa liczone na kilku wątkach.</li>
+<li>Dalekie atrapy do 8 km: ziemia, budynki, lasy i tor. Końca świata nie widać.</li>
+<li>Suwak „Zasięg drzew” w ustawieniach.</li>
+<li>Generator stacji sam pobiera dane OSM, wyjazdy zaznacza się punktami na mapie, poprawione perony.</li>
+<li>Menu „Narzędzia”: edytor i generator stacji, kreator światów, import pojazdu E3D.</li>
+</ul>
+<p><a href="/785/changelog">Wyniki wydajności i pełny changelog</a></p>
+</div><div class="post">
+<h3>v0.2.0-alpha: narzędzia w paczce</h3>
+<ul><li>Python, texcook i stationgen w paczce, menu „Narzędzia”, import E3D w stylu gry.</li></ul>
+</div>
+<div class="post">
+<h3>v0.1.0-alpha i v0.1.1-alpha: pierwsze wydania</h3>
+<ul><li>Jazda SM42 po stacjach z OpenStreetMap, edytor, generator, zapis gry.</li></ul>
+</div>
+</div>
+</section>
+</main>
+<aside class="side">
+<div class="box"><div class="in">
+<a class="dl" href="https://github.com/MXNGM/new785/tags">Pobierz 785<small>v1.0.0 dla Windows (kliknij najnowszą)</small></a>
+</div></div>
+<section class="box">
+<h2>Tutoriale</h2>
+<div class="in">
+<ul><li><a href="https://youtu.be/63OfpZoKqFw">785: narzędzia</a></li><li><a href="https://youtu.be/-Mi1zPsNcJM">785: jazda</a></li></ul>
+</div>
+</section>
+<section class="box">
+<h2>Wymagania</h2>
+<div class="in">
+<dl>
+<dt>System</dt><dd>Windows 10 lub 11</dd>
+<dt>Procesor</dt><dd>z AVX, np. Xeon E5-1650 v1</dd>
+<dt>Grafika</dt><dd>OpenGL 4.5 i 2 GB VRAM, np. GTX 960</dd>
+</dl>
+</div>
+</section>
+<section class="box">
+<h2>Linki</h2>
+<div class="in">
+<ul><li><a href="https://github.com/MXNGM/new785">Kod na GitHubie</a></li><li><a href="https://github.com/MXNGM/new785/issues">Zgłoś błąd</a></li><li><a href="/785/changelog">Pełny changelog</a></li><li><a href="/">hoppe.org.pl</a></li></ul>
+</div>
+</section>
+</aside>
+</div>
+<footer class="end">785mm – Symulator Kolei · <a href="https://github.com/MXNGM/new785">GitHub</a> · Dane map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL</footer>
+</div>
+</body>
+</html>

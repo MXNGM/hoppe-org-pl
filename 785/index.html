@@ -12,25 +12,17 @@
 <body>
 <div id="page">
 <header class="top"><div><h1>785mm</h1><p>Symulator kolei budowany od zera, na własnym silniku TEngine</p></div></header>
-<nav class="nav" aria-label="Strona gry"><a href="/785#o-grze">O grze</a><a href="/785#beta">Dla betatesterów</a><a href="/785/help">Pomoc</a><a href="/785#aktualnosci">Aktualności</a><a href="/785#mapa">Mapa</a><a href="/785#zrzuty">Zrzuty</a><a href="/785#postep">Postęp prac</a><a href="/785/changelog">Changelog</a><a class="home" href="/">hoppe.org.pl</a></nav>
+<nav class="nav" aria-label="Strona gry"><a href="/785/o-grze">O grze</a><a href="/785/dla-betatesterow">Dla betatesterów</a><a href="/785/help">Pomoc</a><a href="/785/aktualnosci">Aktualności</a><a href="/785/mapa">Mapa</a><a href="/785/zrzuty">Zrzuty</a><a href="/785/postep">Postęp prac</a><a href="/785/changelog">Changelog</a><a class="home" href="/">hoppe.org.pl</a></nav>
 <div class="cols">
 <main>
-<section class="box" id="o-grze">
-<h2>O grze</h2>
+<section class="box">
+<h2>Witaj w 785mm</h2>
 <div class="in">
 <p><b>785mm</b> to darmowy, tworzony przeze mnie w pojedynkę symulator kolei dla Windows. Silnik TEngine jest napisany w C++ i OpenGL, a grafika celuje w styl gier z ery PS1/PS2: low-poly, małe tekstury, czytelne kolory. Gra jest w trakcie prac.</p>
-<ul>
-<li><b>Fizyka składu:</b> każdy wagon liczony osobno, z luzem w sprzęgach, pracą zderzaków i oporami toru.</li>
-<li><b>Hamulec:</b> pneumatyka z przewodem głównym i zbiornikami. Hamowanie dociera na koniec składu z opóźnieniem.</li>
-<li><b>Lokomotywa:</b> rozruch silnika, paliwo, chłodzenie i sprężarka. Przegrzanie lub przeciążenie ją wyłącza.</li>
-<li><b>Stacje z prawdziwych map:</b> generator buduje z OpenStreetMap tory, rozjazdy, perony, drogi, budynki i zieleń.</li>
-<li><b>Edytor w grze:</b> układanie torów i rozjazdów, pochylenia, przechyłka, widok 2D.</li>
-<li><b>Tabor i mody:</b> SM42 i wagony, import modeli z MaSzyny. Pojazdy, stacje i składy to pliki, które można podmieniać.</li>
-</ul>
-<p>Paczka do pobrania nie zawiera modeli pojazdów, więc lokomotywy i wagony są w niej prostymi bryłami.</p>
+<p><a href="/785/o-grze">Więcej o grze &raquo;</a></p>
 </div>
 </section>
-<section class="box beta" id="beta">
+<section class="box beta">
 <h2>Dla betatesterów</h2>
 <div class="in">
 <p><b>!!! Uwaga, kochani !!!</b></p>
@@ -44,8 +36,8 @@
 <p>Jakieś pytania? Piszcie do mnie 🙂</p>
 </div>
 </section>
-<section class="box" id="aktualnosci">
-<h2>Aktualności</h2>
+<section class="box">
+<h2>Najnowsze</h2>
 <div class="in">
 <div class="post">
 <h3>v1.0.0: wielkie mapy i dalekie widoki</h3>
@@ -60,41 +52,23 @@
 <li>Generator stacji sam pobiera dane OSM, wyjazdy zaznacza się punktami na mapie, poprawione perony.</li>
 <li>Menu „Narzędzia”: edytor i generator stacji, kreator światów, import pojazdu E3D.</li>
 </ul>
-<p><a href="/785/changelog">Wyniki wydajności i pełny changelog</a></p>
-</div><div class="post">
-<h3>v0.2.0-alpha: narzędzia w paczce</h3>
-<ul><li>Python, texcook i stationgen w paczce, menu „Narzędzia”, import E3D w stylu gry.</li></ul>
+
 </div>
-<div class="post">
-<h3>v0.1.0-alpha i v0.1.1-alpha: pierwsze wydania</h3>
-<ul><li>Jazda SM42 po stacjach z OpenStreetMap, edytor, generator, zapis gry.</li></ul>
-</div>
+<p><a href="/785/aktualnosci">Wszystkie aktualności &raquo;</a> · <a href="/785/changelog">Pełny changelog</a></p>
 </div>
 </section>
-<section class="box" id="mapa">
-<h2>Mapa</h2>
+<section class="box">
+<h2>Na skróty</h2>
 <div class="in">
-<p><b>Zagłębie Dąbrowskie</b> to największy świat w 785: cztery kafle połączone w jedną sieć. Plany narysowane są z tych samych plików, które wczytuje gra.</p>
-<div class="tabs"><button type="button" aria-pressed="true" data-plan="zaglebie" data-km="828" data-sw="1348">Zagłębie Dąbrowskie</button><button type="button" aria-pressed="false" data-plan="dabrowa_gornicza" data-km="15,3" data-sw="44">Dąbrowa Górnicza</button><button type="button" aria-pressed="false" data-plan="wroclaw_glowny" data-km="81,8" data-sw="253">Wrocław Główny</button></div>
-<a class="map" id="planlink" href="/assets/785/plany/zaglebie.svg"><img id="plan" src="/assets/785/plany/zaglebie.svg" width="1600" height="1428" alt="Plan torów: Zagłębie Dąbrowskie"></a>
-<p role="status"><b id="km">828</b> km toru, <b id="sw">1348</b> zwrotnic (żółte punkty). Kliknij mapę, żeby ją powiększyć.</p>
-</div>
-</section>
-<section class="box" id="zrzuty">
-<h2>Zrzuty z gry</h2>
-<div class="in">
-<div class="shots two"><a href="/assets/785/zdjecia/miasto.jpg"><img src="/assets/785/zdjecia/miasto.jpg" alt="Miasto i rozległy układ torowy z peronami" loading="lazy"></a><a href="/assets/785/zdjecia/perony.jpg"><img src="/assets/785/zdjecia/perony.jpg" alt="Perony i łuki torów pod słońce" loading="lazy"></a><a href="/assets/785/zdjecia/tory.jpg"><img src="/assets/785/zdjecia/tory.jpg" alt="Tory wśród drzew i budynków" loading="lazy"></a><a href="/assets/785/zdjecia/z-gory.jpg"><img src="/assets/785/zdjecia/z-gory.jpg" alt="Stacja i miasto z góry" loading="lazy"></a></div><p class="meta">Zrzuty z wczesnych wersji gry.</p>
-</div>
-</section>
-<section class="box" id="postep">
-<h2>Postęp prac</h2>
-<div class="in">
-<table>
-<tr><th>Gotowe</th><th>W trakcie</th><th>W planach</th></tr>
-<tr><td>Silnik, tory i dynamika pociągów<br>Tabor na torze 1435 mm<br>Launcher i składanie składów<br>Generator stacji z OpenStreetMap<br>Edytor stacji jako osobny program<br>Światy łączone ze stacji i zapis gry<br>Kabina z klikalnymi przełącznikami<br>Dźwięki lokomotywy i otoczenia</td>
-<td>Dopracowanie kabiny i animacji pojazdów<br>Testy i wydajność: cel to 60 FPS na GTX 960</td>
-<td>Chodzenie i wsiadanie<br>Sterowanie ruchem (SCS-1)<br>Multiplayer: maszynista i dyżurny ruchu<br>Tor wąski 785 mm, od którego pochodzi nazwa</td></tr>
-</table>
+<ul>
+<li><a href="/785/o-grze">O grze</a>: co potrafi 785mm</li>
+<li><a href="/785/dla-betatesterow">Dla betatesterów</a>: pobieranie i zgłaszanie błędów</li>
+<li><a href="/785/help">Pomoc</a>: obsługa gry i narzędzi</li>
+<li><a href="/785/aktualnosci">Aktualności</a> i <a href="/785/changelog">Changelog</a></li>
+<li><a href="/785/mapa">Mapa</a>: plany torów światów</li>
+<li><a href="/785/zrzuty">Zrzuty z gry</a></li>
+<li><a href="/785/postep">Postęp prac</a></li>
+</ul>
 </div>
 </section>
 </main>
@@ -128,19 +102,5 @@
 </div>
 <footer class="end">785mm – Symulator Kolei · <a href="https://github.com/MXNGM/new785">GitHub</a> · Dane map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL</footer>
 </div>
-<script>
-const tabs = document.querySelectorAll('[data-plan]');
-tabs.forEach(tab => tab.addEventListener('click', () => {
-  tabs.forEach(t => t.setAttribute('aria-pressed', t === tab));
-  const src = '/assets/785/plany/' + tab.dataset.plan + '.svg';
-  const plan = document.getElementById('plan');
-  plan.removeAttribute('height');
-  plan.src = src;
-  plan.alt = 'Plan torów: ' + tab.textContent;
-  document.getElementById('planlink').href = src;
-  document.getElementById('km').textContent = tab.dataset.km;
-  document.getElementById('sw').textContent = tab.dataset.sw;
-}));
-</script>
 </body>
 </html>

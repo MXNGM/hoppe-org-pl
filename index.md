@@ -19,9 +19,21 @@ www.hoppe.org.pl\
 │       ├── plany\        – plany torów (SVG)
 │       └── zdjecia\      – zrzuty z gry (JPG/WebP)
 └── 785\
-    ├── index.html        – strona gry
-    ├── changelog\
-    │   └── index.html    – changelog
-    └── help\
-        └── index.html    – pomoc dla betatesterów
+    ├── index.html        – start gry (skrót)
+    ├── o-grze\
+    │   └── index.html    – o grze
+    ├── dla-betatesterow\
+    │   └── index.html    – betatesterzy
+    ├── help\
+    │   └── index.html    – pomoc
+    ├── aktualnosci\
+    │   └── index.html    – aktualności
+    ├── mapa\
+    │   └── index.html    – mapa (plany torów)
+    ├── zrzuty\
+    │   └── index.html    – zrzuty
+    ├── postep\
+    │   └── index.html    – postęp prac
+    └── changelog\
+        └── index.html    – changelog
 ```
