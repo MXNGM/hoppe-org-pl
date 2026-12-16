@@ -18,5 +18,12 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/785/changelog.html",
+      "destination": "/785/changelog",
+      "permanent": true
+    }
   ]
 }

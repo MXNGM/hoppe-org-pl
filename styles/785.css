@@ -7,7 +7,7 @@ a:hover { color: #c26a00; text-decoration: underline; }
 img { max-width: 100%; }
 h1, h2, h3 { font-family: "Trebuchet MS", "Lucida Grande", Verdana, sans-serif; line-height: 1.25; }
 #page { width: 1000px; max-width: 100%; margin: 20px auto; background: #e9ecf0; border: 1px solid #141b25; box-shadow: 0 4px 24px rgba(0,0,0,.55); }
-.top { display: flex; align-items: flex-end; min-height: 150px; padding: 14px 20px; color: #fff; background: linear-gradient(90deg, rgba(16,30,52,.95) 25%, rgba(16,30,52,.15)), url(zdjecia/panorama.jpg) center 62% / cover; text-shadow: 0 2px 3px #000; }
+.top { display: flex; align-items: flex-end; min-height: 150px; padding: 14px 20px; color: #fff; background: linear-gradient(90deg, rgba(16,30,52,.95) 25%, rgba(16,30,52,.15)), url(../assets/785/zdjecia/panorama.jpg) center 62% / cover; text-shadow: 0 2px 3px #000; }
 .top h1 { margin: 0; font-size: 44px; }
 .top p { margin: 0; font-size: 14px; color: #dbe6f7; }
 .nav { display: flex; flex-wrap: wrap; background: linear-gradient(#4a6c9b, #223a5c); border-top: 3px solid #f2a81e; border-bottom: 1px solid #101a2a; padding: 0 8px; }
