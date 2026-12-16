@@ -8,6 +8,9 @@
 <meta name="description" content="Jak pobrać 785mm i zgłaszać błędy: lista wersji, tutoriale, GitHub Issues.">
 <link rel="icon" href="/styles/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/styles/785.css">
+<style>
+kbd { display: inline-block; padding: 0 5px; font: bold 11px Verdana, sans-serif; color: #1d2f4a; background: linear-gradient(#fff, #dfe5ee); border: 1px solid #9aa5b4; border-bottom-width: 2px; border-radius: 3px; white-space: nowrap; }
+</style>
 </head>
 <body>
 <div id="page">
@@ -18,14 +21,64 @@
 <section class="box beta">
 <h2>Dla betatesterów</h2>
 <div class="in">
-<p><b>!!! Uwaga, kochani !!!</b></p>
-<p><b>Pobierz 785:</b> <a href="https://github.com/MXNGM/new785/tags">lista wersji na GitHubie</a> (kliknij najnowszą).<br>
+<p><b>!!! Uwaga, kochani !!!</b> 785mm jest we wczesnej fazie testów. Będzie się zdarzało, że coś nie działa, a Wasze zgłoszenia naprawdę pomagają ją poprawiać. Dzięki, że testujecie!</p>
+<p><b>Pobierz 785:</b> <a href="https://github.com/MXNGM/new785/releases">lista wydań na GitHubie</a> (najnowsze jest na górze).<br>
 <b>Tutorial, narzędzia:</b> <a href="https://youtu.be/63OfpZoKqFw">youtu.be/63OfpZoKqFw</a><br>
 <b>Tutorial, jazda:</b> <a href="https://youtu.be/-Mi1zPsNcJM">youtu.be/-Mi1zPsNcJM</a></p>
-<p><b>Jak zgłaszać błędy</b></p>
-<ol><li>Wejdź na <a href="https://github.com/MXNGM/new785/issues">github.com/MXNGM/new785/issues</a> i kliknij <b>New issue</b> (po prawej u góry).</li>
-<li>Wpisz tytuł i opisz, co się stało.</li>
-<li>Po prawej wybierz <b>Type</b>: <b>Bug</b> dla błędów, <b>Feature</b> dla sugestii.</li></ol>
+</div>
+</section>
+<section class="box" id="start">
+<h2>Jak uruchomić grę</h2>
+<div class="in">
+<p class="step"><b>1. Pobierz.</b> Wejdź na <a href="https://github.com/MXNGM/new785/releases">listę wydań</a>, wybierz najnowsze i pobierz plik <b>785-v…-windows.zip</b> (około 85 MB) z sekcji <b>Assets</b>.</p>
+<p class="step"><b>2. Rozpakuj.</b> Wypakuj cały zip do dowolnego folderu (np. <b>C:\Gry\785</b>). Nie uruchamiaj gry z wnętrza zipa. Gra nie wymaga instalacji.</p>
+<p class="step"><b>3. Uruchom.</b> Kliknij dwukrotnie <b>785.exe</b>. Windows może zapytać o zaufanie do nieznanego programu (SmartScreen): wybierz „Więcej informacji”, potem „Uruchom mimo to”. Pojawi się menu główne.</p>
+<p class="step"><b>4. Pierwsza jazda.</b> <b>Nowa jazda</b> → wybierz świat albo stację → złóż skład (lokomotywa i wagony) → kliknij na mapie tor, na którym ma stanąć skład → wybierz start w kabinie albo z zewnątrz i jedź. <b>Esc</b> otwiera menu pauzy.</p>
+<p class="step"><b>5. Narzędzia.</b> W menu <b>Narzędzia</b> są edytor stacji, generator stacji z OpenStreetMap, kreator światów i import pojazdu. Generator potrzebuje internetu.</p>
+<p>Paczka nie zawiera modeli pojazdów, więc lokomotywy i wagony są prostymi bryłami. Wszystkie klawisze, ustawienia i narzędzia opisuje <a href="/785/help">strona Pomoc</a>. Gra działa słabo? Zmniejsz w ustawieniach „Zasięg drzew” i jakość obrazu.</p>
+</div>
+</section>
+<section class="box" id="wymagania">
+<h2>Wymagania systemowe</h2>
+<div class="in">
+<table class="req">
+<tr><th></th><th>Minimalne</th><th>Rekomendowane</th></tr>
+<tr><th>OS</th><td>Windows 10/11</td><td>Windows 67</td></tr>
+<tr><th>CPU</th><td>Tak</td><td>Intel i67-420sex</td></tr>
+<tr><th>GPU</th><td>Może</td><td>RTX99999999</td></tr>
+<tr><th>RAM</th><td>500 MB</td><td>676767 TB</td></tr>
+<tr><th>Miejsce na dysku</th><td>500 MB</td><td>2 miliony TB</td></tr>
+</table>
+<p class="meta">A tak na serio: Windows 10 lub 11, procesor z AVX (np. Xeon E5-1650 v1), karta z OpenGL 4.5 i 2 GB pamięci (np. GTX 960, na niej celujemy w 60 FPS). Zip waży ok. 85 MB, rozpakowany z zapisami zajmuje kilkaset MB.</p>
+</div>
+</section>
+<section class="box" id="zglos">
+<h2>Jak zgłosić błąd</h2>
+<div class="in">
+<p>Zgłoszenia trafiają na GitHuba jako tzw. <b>issue</b> (<a href="https://github.com/MXNGM/new785/issues">lista zgłoszeń</a>), skąd widzę je od razu i mogę odpowiadać. Do zgłoszenia potrzebne jest <b>darmowe konto na <a href="https://github.com/signup">github.com</a></b>. Są dwa sposoby.</p>
+<p><b>Sposób 1: formularz na tej stronie.</b> Wypełnij pola poniżej i kliknij przycisk. Otworzy się GitHub z gotowym, wypełnionym zgłoszeniem. Zgłoszenie pojawia się na GitHubie dopiero po kliknięciu tam zielonego przycisku <b>Submit new issue</b>.</p>
+<form class="form" id="bugform">
+<label>Rodzaj zgłoszenia<select name="type"><option value="Bug">Błąd (Bug): coś nie działa</option><option value="Feature">Sugestia (Feature): pomysł na nową rzecz</option></select></label>
+<label>Tytuł (krótko, o co chodzi)<input name="title" required maxlength="120" placeholder="np. Gra zamyka się po wybraniu stacji Łazy"></label>
+<label>Wersja gry<input name="ver" value="v1.0.0" maxlength="40"></label>
+<label>Co się stało?<textarea name="what" required rows="4" placeholder="Opisz własnymi słowami, co zobaczyłeś. Jeśli był komunikat błędu, przepisz go."></textarea></label>
+<label>Jak to odtworzyć? (kroki)<textarea name="steps" rows="4" placeholder="1. Uruchomiłem 785.exe&#10;2. Nowa jazda, świat Zagłębie&#10;3. Kliknąłem tor i gra się zamknęła"></textarea></label>
+<label>Czego się spodziewałeś?<textarea name="expected" rows="2" placeholder="Co powinno się stać"></textarea></label>
+<label>Twój komputer<input name="pc" maxlength="160" placeholder="np. Windows 11, GTX 1650, 16 GB RAM"></label>
+<button type="submit" class="dl">Przejdź do GitHuba i wyślij zgłoszenie<small>otworzy się nowa karta z wypełnionym zgłoszeniem</small></button>
+</form>
+<p></p>
+<p><b>Sposób 2: ręcznie na GitHubie.</b></p>
+<ol>
+<li>Zaloguj się na <a href="https://github.com">github.com</a> (albo załóż konto).</li>
+<li>Wejdź na <a href="https://github.com/MXNGM/new785/issues">github.com/MXNGM/new785/issues</a> i kliknij zielony przycisk <b>New issue</b> (po prawej u góry).</li>
+<li>W polu <b>Title</b> wpisz krótki tytuł.</li>
+<li>W polu opisu napisz: co się stało, jak to odtworzyć krok po kroku, czego się spodziewałeś i jaką masz wersję gry oraz komputer.</li>
+<li>Dołącz zrzut ekranu: wklej go w pole opisu (<kbd>Ctrl</kbd>+<kbd>V</kbd>) albo przeciągnij plik.</li>
+<li>Po prawej, w polu <b>Type</b>, wybierz <b>Bug</b> dla błędów albo <b>Feature</b> dla sugestii.</li>
+<li>Kliknij <b>Submit new issue</b>. Dostaniesz powiadomienie mailem, gdy odpowiem.</li>
+</ol>
+<p><b>Dobre zgłoszenie</b> zawiera: konkretny tytuł, kroki do odtworzenia, zrzut ekranu lub opis komunikatu, wersję gry i dane komputera. Jeden błąd to jedno zgłoszenie. Przed napisaniem zajrzyj na <a href="https://github.com/MXNGM/new785/issues">listę zgłoszeń</a>: być może ktoś już to zgłosił (wtedy dopisz komentarz).</p>
 <p>Jakieś pytania? Piszcie do mnie 🙂</p>
 </div>
 </section>
@@ -60,5 +113,14 @@
 </div>
 <footer class="end">785mm – Symulator Kolei · <a href="https://github.com/MXNGM/new785">GitHub</a> · Dane map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL</footer>
 </div>
+<script>
+document.getElementById('bugform').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var f = e.target, v = function (n) { return f.elements[n].value.trim(); };
+  var body = '## Co się stało\n' + v('what') + '\n\n## Kroki do odtworzenia\n' + (v('steps') || '(brak)') + '\n\n## Czego się spodziewałem\n' + (v('expected') || '(brak)') + '\n\n## Środowisko\n- Wersja gry: ' + (v('ver') || '?') + '\n- Komputer: ' + (v('pc') || '?') + '\n\n_Zgłoszone z formularza na hoppe.org.pl/785/dla-betatesterow_';
+  var url = 'https://github.com/MXNGM/new785/issues/new?type=' + encodeURIComponent(v('type')) + '&title=' + encodeURIComponent(v('title')) + '&body=' + encodeURIComponent(body);
+  window.open(url, '_blank', 'noopener');
+});
+</script>
 </body>
 </html>
