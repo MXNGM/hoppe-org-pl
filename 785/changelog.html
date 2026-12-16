@@ -3,71 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f4f6f8">
+<meta name="theme-color" content="#223a5c">
 <title>Changelog – 785mm</title>
-<meta name="description" content="Co nowego w kolejnych wersjach symulatora kolei 785mm: zmiany, zrzuty ekranu i wyniki wydajności.">
+<meta name="description" content="Co nowego w kolejnych wersjach symulatora kolei 785mm.">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="/785/785.css">
-<style>
-.log { padding-block: 3rem 4rem; }
-.log article { padding-block: 2rem; border-top: 1px solid var(--rule); }
-.log h3 { margin: 0 0 1rem; font-size: 1.4rem; }
-.log .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem; margin: 0 0 1.5rem; }
-.log .shots img { width: 100%; height: auto; border-radius: 4px; display: block; }
-.log table { border-collapse: collapse; width: 100%; font-size: 0.95rem; margin-top: 1rem; }
-.log th, .log td { border-bottom: 1px solid var(--rule); padding: 0.45rem 0.75rem 0.45rem 0; text-align: left; vertical-align: top; }
-.log th { color: var(--steel); font-weight: 600; }
-</style>
+<link rel="stylesheet" href="/785/785.css?v=2">
 </head>
 <body>
-<nav class="wrap bar" aria-label="Strona gry">
-  <a class="logo" href="/785">785mm</a>
-  <a href="/785#zrzuty">Zrzuty</a>
-  <a href="/785#stacje">Stacje</a>
-  <a href="/785#postep">Postęp prac</a>
-  <a href="/785/changelog.html" aria-current="page">Changelog</a>
-  <a class="home" href="/">hoppe.org.pl</a>
-</nav>
-
-<main class="wrap log">
-  <h1>Changelog</h1>
-
-  <article>
-    <h3>v0.3.0-alpha (w przygotowaniu)</h3>
-    <div class="shots">
-      <img src="/785/zdjecia/changelog/swiat-z-gory-1.webp" alt="Świat 785 z góry: tor, miasto i lasy aż po horyzont" loading="lazy">
-      <img src="/785/zdjecia/changelog/swiat-z-gory-2.webp" alt="Węzeł Łazy z góry" loading="lazy">
-      <img src="/785/zdjecia/changelog/kabina-sm42.webp" alt="Kabina SM42 w czasie jazdy" loading="lazy">
-    </div>
-    <ul>
-      <li>Po optymalizacjach i zrobieniu światów, przy zasięgu drzew 4 km, węzeł Łazy renderuje się w 60 FPS. Wczytywanie gigantycznych map nie trwa wieczność.</li>
-      <li>Zasięg widzenia: jak ma się coś więcej niż kalkulator, może być praktycznie nieskończony. Mapa jest pocięta na kawałki 1×1 km, a dalekie kawałki mają uproszczone wersje, więc widać całą okolicę naraz i są ładne widoki na górskich liniach.</li>
-      <li>Wczytywanie w tle za ekranem ładowania z paskiem postępu; tory, sceneria i drzewa liczone na kilku wątkach.</li>
-      <li>Dalekie atrapy do 8 km: ziemia, budynki, lasy, tor. Końca świata nie widać.</li>
-      <li>Suwak „Zasięg drzew” w ustawieniach.</li>
-      <li>Generator stacji sam pobiera dane OSM, wyjazdy jako punkty na mapie, poprawione perony (np. Zawiercie 1/2).</li>
-      <li>Menu „Narzędzia”: edytor i generator stacji, kreator światów, import pojazdu E3D.</li>
-      <li>Prostszy, lżejszy dym.</li>
-    </ul>
-    <table>
-      <tr><th>Test (RTX 2060)</th><th>Przed</th><th>Po</th></tr>
-      <tr><td>Wczytanie „Testowego Świata” (4 kafle, 828 km torów)</td><td>ok. 13 s + minuty przy zmianie kamery</td><td>ok. 3 s</td></tr>
-      <tr><td>Odczyt plików stacji (15 MB)</td><td>3,8 s</td><td>0,65 s</td></tr>
-      <tr><td>Drzewa całego świata</td><td>149 s (17,7 mln)</td><td>liczone na kawałek w tle</td></tr>
-      <tr><td>Lot kamerą 300 m/s</td><td>zacięcia po kilka sekund</td><td>17–18 ms na klatkę</td></tr>
-      <tr><td>Węzeł Łazy z góry, drzewa do 4 km (1920×1080)</td><td>–</td><td>55–60 FPS</td></tr>
-    </table>
-  </article>
-
-  <article>
-    <h3>v0.2.0-alpha</h3>
-    <ul><li>Narzędzia w paczce (Python, texcook, stationgen), menu „Narzędzia”, import E3D w stylu gry.</li></ul>
-  </article>
-
-  <article>
-    <h3>v0.1.0-alpha, v0.1.1-alpha</h3>
-    <ul><li>Pierwsze wydania: jazda SM42 po stacjach z OSM, edytor, generator, zapis gry.</li></ul>
-  </article>
+<div id="page">
+<header class="top"><div><h1>785mm</h1><p>Symulator kolei budowany od zera, na własnym silniku TEngine</p></div></header>
+<nav class="nav" aria-label="Strona gry"><a href="/785#o-grze">O grze</a><a href="/785#beta">Dla betatesterów</a><a href="/785#aktualnosci">Aktualności</a><a href="/785#mapa">Mapa</a><a href="/785#zrzuty">Zrzuty</a><a href="/785#postep">Postęp prac</a><a href="/785/changelog.html">Changelog</a><a class="home" href="/">hoppe.org.pl</a></nav>
+<div class="cols">
+<main>
+<section class="box">
+<h2>Changelog</h2>
+<div class="in">
+<div class="post">
+<h3>v1.3.0: wielkie mapy i dalekie widoki</h3>
+<p class="meta">16.12.2026</p>
+<div class="shots"><a href="/785/zdjecia/changelog/swiat-z-gory-1.webp"><img src="/785/zdjecia/changelog/swiat-z-gory-1.webp" alt="Świat z góry: tor, miasto i lasy po horyzont" loading="lazy"></a><a href="/785/zdjecia/changelog/swiat-z-gory-2.webp"><img src="/785/zdjecia/changelog/swiat-z-gory-2.webp" alt="Węzeł Łazy z góry" loading="lazy"></a><a href="/785/zdjecia/changelog/kabina-sm42.webp"><img src="/785/zdjecia/changelog/kabina-sm42.webp" alt="Kabina SM42 w czasie jazdy" loading="lazy"></a></div>
+<ul>
+<li>Węzeł Łazy renderuje się w 60 FPS przy zasięgu drzew 4 km. Wczytywanie ogromnych map nie trwa już wieczność.</li>
+<li>Mapa pocięta na kawałki 1×1 km z uproszczonymi wersjami w oddali: widać całą okolicę naraz.</li>
+<li>Wczytywanie w tle za ekranem ładowania; tory, sceneria i drzewa liczone na kilku wątkach.</li>
+<li>Dalekie atrapy do 8 km: ziemia, budynki, lasy i tor. Końca świata nie widać.</li>
+<li>Suwak „Zasięg drzew” w ustawieniach.</li>
+<li>Generator stacji sam pobiera dane OSM, wyjazdy zaznacza się punktami na mapie, poprawione perony.</li>
+<li>Menu „Narzędzia”: edytor i generator stacji, kreator światów, import pojazdu E3D.</li>
+</ul>
+<table>
+<tr><th>Test (RTX 2060)</th><th>Przed</th><th>Po</th></tr>
+<tr><td>Wczytanie świata Zagłębie Dąbrowskie (4 kafle, 828 km torów)</td><td>ok. 13 s + minuty przy zmianie kamery</td><td>ok. 3 s</td></tr>
+<tr><td>Odczyt plików stacji (15 MB)</td><td>3,8 s</td><td>0,65 s</td></tr>
+<tr><td>Drzewa całego świata</td><td>149 s (17,7 mln)</td><td>liczone kawałkami w tle</td></tr>
+<tr><td>Lot kamerą 300 m/s</td><td>zacięcia po kilka sekund</td><td>17–18 ms na klatkę</td></tr>
+<tr><td>Węzeł Łazy z góry, drzewa do 4 km</td><td>–</td><td>55–60 FPS</td></tr>
+</table>
+</div><div class="post">
+<h3>v0.2.0-alpha: narzędzia w paczce</h3>
+<ul><li>Python, texcook i stationgen w paczce, menu „Narzędzia”, import E3D w stylu gry.</li></ul>
+</div>
+<div class="post">
+<h3>v0.1.0-alpha i v0.1.1-alpha: pierwsze wydania</h3>
+<ul><li>Jazda SM42 po stacjach z OpenStreetMap, edytor, generator, zapis gry.</li></ul>
+</div>
+</div>
+</section>
 </main>
+<aside class="side">
+<div class="box"><div class="in">
+<a class="dl" href="https://github.com/MXNGM/new785/tags">Pobierz 785<small>v1.3.0 dla Windows (kliknij najnowszą)</small></a>
+</div></div>
+<section class="box">
+<h2>Tutoriale</h2>
+<div class="in">
+<ul><li><a href="https://youtu.be/63OfpZoKqFw">785: narzędzia</a></li><li><a href="https://youtu.be/-Mi1zPsNcJM">785: jazda</a></li></ul>
+</div>
+</section>
+<section class="box">
+<h2>Wymagania</h2>
+<div class="in">
+<dl>
+<dt>System</dt><dd>Windows 10 lub 11</dd>
+<dt>Procesor</dt><dd>z AVX, np. Xeon E5-1650 v1</dd>
+<dt>Grafika</dt><dd>OpenGL 4.5 i 2 GB VRAM, np. GTX 960</dd>
+</dl>
+</div>
+</section>
+<section class="box">
+<h2>Linki</h2>
+<div class="in">
+<ul><li><a href="https://github.com/MXNGM/new785">Kod na GitHubie</a></li><li><a href="https://github.com/MXNGM/new785/issues">Zgłoś błąd</a></li><li><a href="/785/changelog.html">Pełny changelog</a></li><li><a href="/">hoppe.org.pl</a></li></ul>
+</div>
+</section>
+</aside>
+</div>
+<footer class="end">785mm – Symulator Kolei · <a href="https://github.com/MXNGM/new785">GitHub</a> · Dane map © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, ODbL</footer>
+</div>
 </body>
 </html>
