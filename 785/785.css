@@ -46,6 +46,10 @@ dd { color: var(--steel); }
 .cols h3 { margin: 1rem 0 0.75rem; font-size: 1.15rem; }
 .cols ul { margin: 0; padding: 0; list-style: none; color: var(--steel); }
 .cols li { padding-block: 0.3rem; }
+.beta { margin-bottom: 5rem; padding: 2rem; border: 1px solid var(--rule); border-top: 6px solid var(--amber); border-radius: 8px; background: #fff; overflow-wrap: anywhere; }
+.beta h3 { margin: 1.5rem 0 0.5rem; }
+.beta .warn { font-weight: 700; }
+.beta li { padding-block: 0.2rem; }
 .gallery { padding-bottom: 5rem; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 .grid img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; }
