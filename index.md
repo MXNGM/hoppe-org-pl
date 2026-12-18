@@ -17,7 +17,7 @@ www.hoppe.org.pl\
 ├── assets\
 │   └── 785\
 │       ├── plany\        – plany torów (SVG)
-│       └── zdjecia\      – zrzuty z gry (JPG/WebP)
+│       └── zdjecia\      – zrzuty z gry (JPG/WebP): swiat-*.webp (widoki świata), interfejs\ (menu, Nowa jazda, kreator światów, generator), changelog\
 └── 785\
     ├── index.html        – start gry (skrót)
     ├── o-grze\

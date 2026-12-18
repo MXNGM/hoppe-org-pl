@@ -27,9 +27,12 @@ ul, ol { padding-left: 20px; }
 .beta > h2 { background: linear-gradient(#ffe9ab, #f6c34a); border-bottom-color: #d9a53a; }
 .post + .post { margin-top: 14px; padding-top: 12px; border-top: 1px dashed #b9c2ce; }
 .post h3 { margin: 0; font-size: 17px; color: #14467c; }
+.in > h3 { margin: 16px 0 6px; font-size: 15px; color: #14467c; }
 .meta { margin: 0 0 8px; font-size: 11px; color: #6b7686; }
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
 .shots.two { grid-template-columns: 1fr 1fr; }
+.shots.one { grid-template-columns: 1fr; }
+.shots.one img { aspect-ratio: 16 / 9; }
 .shots img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border: 1px solid #9aa5b4; padding: 2px; background: #fff; }
 table { width: 100%; border-collapse: collapse; margin-bottom: 10px; font-size: 12px; }
 th, td { padding: 4px 8px; border: 1px solid #c6ced9; text-align: left; vertical-align: top; }

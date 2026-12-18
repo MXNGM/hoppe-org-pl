@@ -39,13 +39,17 @@ h3 { margin: 14px 0 6px; font-size: 14px; color: #14467c; }
 <section class="box" id="menu">
 <h2>2. Menu główne</h2>
 <div class="in">
+<p>Po lewej jest menu, po prawej widok świata. Pod nazwą gry stoi etykieta wersji („wersja alfa”).</p>
+<div class="shots one"><a href="/assets/785/zdjecia/interfejs/menu.webp"><img src="/assets/785/zdjecia/interfejs/menu.webp" alt="Menu główne gry: Jedź dalej, Nowa jazda, Wczytaj grę, Lokomotywownia, Narzędzia, Ustawienia" loading="lazy"></a></div>
 <table>
 <tr><th>Pozycja</th><th>Co robi</th></tr>
-<tr><td>Jedź dalej</td><td>Wznawia ostatnią jazdę (nazwa ostatniej jazdy jest pod przyciskiem).</td></tr>
-<tr><td>Nowa jazda</td><td>Wybór świata lub stacji i składu (<a href="#nowa-jazda">rozdział 3</a>).</td></tr>
+<tr><td>Jedź dalej</td><td>Wznawia ostatnią jazdę. Pod przyciskiem jest jej opis: świat i pojazd (np. „Testowy Świat, sm42”).</td></tr>
+<tr><td>Nowa jazda</td><td>Wybór świata lub stacji i składu w trzech krokach (<a href="#nowa-jazda">rozdział 3</a>).</td></tr>
+<tr><td>Wczytaj grę</td><td>Wczytanie zapisanej gry. W tej wersji pozycja jest jeszcze nieaktywna.</td></tr>
+<tr><td>Lokomotywownia</td><td>Nowa pozycja menu. Opis dojdzie, gdy funkcja będzie gotowa.</td></tr>
 <tr><td>Narzędzia</td><td>Edytor stacji, generator stacji z OpenStreetMap, kreator światów, import pojazdu.</td></tr>
 <tr><td>Ustawienia</td><td>Zakładki: Obraz, Wygląd, Dym, Dźwięk, Klawisze (<a href="#ustawienia">rozdział 5</a>).</td></tr>
-<tr><td>Zamknij</td><td>Wyjście z gry.</td></tr>
+<tr><td>Wyjdź z gry</td><td>Zamyka grę.</td></tr>
 </table>
 <p>Podczas jazdy <kbd>Esc</kbd> otwiera menu pauzy (kontynuuj, ustawienia, wyjście).</p>
 </div>
@@ -54,13 +58,26 @@ h3 { margin: 14px 0 6px; font-size: 14px; color: #14467c; }
 <section class="box" id="nowa-jazda">
 <h2>3. Nowa jazda</h2>
 <div class="in">
+<p>Nowa jazda to trzy kroki: <b>1 Dokąd</b>, <b>2 Czym</b>, <b>3 Jak</b>. U góry widać, w którym jesteś, a żółty pasek pokazuje postęp. Na dole są przyciski <b>Menu</b> (w kroku 1) albo <b>Wstecz</b>, <b>Dalej</b> i podsumowanie wyboru (świat, liczba pojazdów, długość i masa składu). Pod „Zaawansowane” jest starszy launcher z dodatkowymi opcjami.</p>
+<h3>Krok 1: Dokąd</h3>
+<div class="shots one"><a href="/assets/785/zdjecia/interfejs/nowa-jazda-dokad.webp"><img src="/assets/785/zdjecia/interfejs/nowa-jazda-dokad.webp" alt="Nowa jazda, krok 1 Dokąd: lista światów z miniaturami i podgląd wybranego świata" loading="lazy"></a></div>
 <ol>
-<li>Wybierz <b>świat</b> (kilka stacji połączonych w jedną trasę) albo pojedynczą <b>stację</b>.</li>
-<li>Złóż <b>skład</b>: dodaj lokomotywę i wagony z listy pojazdów. „Wyczyść skład” zaczyna od nowa.</li>
+<li>Przełącz <b>Stacje</b> albo <b>Światy</b>. Świat to kilka stacji połączonych w jedną trasę, stacja to pojedynczy kafel.</li>
+<li>Listę możesz przeszukać polem <b>Szukaj…</b>. Każda pozycja ma miniaturę trasy oraz kilometry torów i liczbę zwrotnic.</li>
+<li>Po prawej widać podgląd wybranego świata: długość torów, liczbę zwrotnic, długość peronów, liczbę kafli i listę wyjazdów. <b>Cały świat</b> wraca do widoku całej mapy.</li>
+</ol>
+<h3>Krok 2: Czym</h3>
+<div class="shots one"><a href="/assets/785/zdjecia/interfejs/nowa-jazda-czym.webp"><img src="/assets/785/zdjecia/interfejs/nowa-jazda-czym.webp" alt="Nowa jazda, krok 2 Czym: skład gracza i biblioteka pojazdów" loading="lazy"></a></div>
+<ol>
+<li>Na górze jest <b>Skład</b>. Możesz mieć kilka składów (<b>+ Skład</b>); <b>Wyczyść</b> opróżnia bieżący. Pod nazwą widać liczbę pojazdów, długość i masę oraz to, że to skład gracza.</li>
+<li>Pod spodem jest <b>Biblioteka</b> z filtrami <b>Wszystkie</b>, <b>Lokomotywy</b> i <b>Wagony</b>. Kliknij pojazd, żeby dodać go do składu.</li>
+<li>Pojazd w składzie ma pole z prędkością początkową (na zrzucie „099 v”).</li>
+</ol>
+<h3>Krok 3: Jak</h3>
+<ol>
 <li>Kliknij na mapie <b>tor</b>, na którym ma stanąć skład. Przycisk <b>Obróć</b> odwraca skład. Jeśli skład się nie mieści na torze, gra to pokaże i trzeba go skrócić albo wybrać inny tor.</li>
 <li>Wybierz start <b>w kabinie</b> albo <b>z zewnątrz</b> i rusz.</li>
 </ol>
-<p>Pod „Zaawansowane” jest starszy launcher z dodatkowymi opcjami.</p>
 </div>
 </section>
 
@@ -148,7 +165,9 @@ h3 { margin: 14px 0 6px; font-size: 14px; color: #14467c; }
 <h2>7. Generator stacji z OpenStreetMap</h2>
 <div class="in">
 <p>Generator buduje stację z prawdziwych danych: tory, rozjazdy, perony, drogi, budynki, płoty i zieleń. Uruchom: <b>Narzędzia → Generator stacji</b> (albo w edytorze „New station from OSM…”). Wymaga internetu: dane pobiera sam.</p>
+<div class="shots one"><a href="/assets/785/zdjecia/interfejs/generator-stacji.webp"><img src="/assets/785/zdjecia/interfejs/generator-stacji.webp" alt="Generator stacji: lista danych OSM po lewej i mapa OpenStreetMap po prawej" loading="lazy"></a></div>
 <ol>
+<li>Wybierz plik z listy <b>Dane OSM</b> (np. bedzin, zawiercie). <b>Odśwież listę</b> wczytuje ją od nowa.</li>
 <li>Wpisz <b>nazwę</b> stacji i znajdź miejsce na mapie. Podkład przełączasz między <b>OSM</b> a <b>Satelitą</b>.</li>
 <li>Rysuj <b>obrys stacji</b>: klikaj kolejne wierzchołki wielokąta wokół torów i budynków. „Cofnij punkt” usuwa ostatni, „Wyczyść” kasuje obrys.</li>
 <li>W zakładce <b>Wyjazdy</b> zaznacz punkty, którymi stacja łączy się z linią (na końcach torów). Nazwij każdy w polu „Dokąd prowadzi”. Nazwa trafia do złącza w pliku stacji.</li>
@@ -162,13 +181,16 @@ h3 { margin: 14px 0 6px; font-size: 14px; color: #14467c; }
 <section class="box" id="swiat">
 <h2>8. Kreator światów</h2>
 <div class="in">
-<p>Świat to kilka stacji ustawionych obok siebie i połączonych złączami. Uruchom: <b>Narzędzia → Kreator światów</b>.</p>
+<p>Świat to kilka stacji (kafli) ustawionych obok siebie i połączonych złączami. Uruchom: <b>Narzędzia → Kreator światów</b>.</p>
+<div class="shots one"><a href="/assets/785/zdjecia/interfejs/kreator-swiata.webp"><img src="/assets/785/zdjecia/interfejs/kreator-swiata.webp" alt="Kreator światów: lista światów, kafle i stacje po lewej, mapa trasy po prawej" loading="lazy"></a></div>
 <ol>
-<li><b>Nowy świat</b> i nazwa.</li>
-<li><b>Dodaj stację</b>: wybierz z listy gotowych stacji i ustaw na planie.</li>
-<li>W zakładce <b>Połączenia</b> połącz złącze jednej stacji ze złączem drugiej. Złącza muszą mieć tę samą liczbę torów, a koniec toru musi być prosty na odcinku 50 m. Brakującą nazwę złącza zapisz przyciskiem „Zapisz nazwę w stacji”.</li>
-<li>Kreator mówi, czy świat jest w porządku (liczba kafli, kilometry torów) i wypisuje uwagi. <b>Zapisz</b> tworzy plik <code>.wld</code>.</li>
-<li><b>Jedź po świecie</b> od razu uruchamia grę na tym świecie.</li>
+<li>Na górze jest lista <b>Światy</b> (np. Testowy Świat, TS2, Zagłębie). Kliknij świat, żeby go edytować, albo <b>Nowy świat</b>, żeby zacząć od zera.</li>
+<li>W polu <b>Nazwa</b> wpisz nazwę świata.</li>
+<li>Lista <b>Kafle</b> pokazuje stacje w świecie. Przycisk <b>×</b> usuwa kafel.</li>
+<li><b>Dodaj stację</b>: kliknij nazwę stacji z listy gotowych (np. Będzin, Częstochowa Osobowa, Dąbrowa Górnicza).</li>
+<li>Po prawej widać mapę trasy. Złącza są punktami: <b>żółte</b> to wyjazdy, <b>zielone</b> to połączone złącza. Złącza muszą mieć tę samą liczbę torów, a koniec toru musi być prosty na odcinku 50 m. <b>Cały świat</b> dopasowuje widok, a w rogu jest skala (np. 5 km).</li>
+<li>Pod listą stacji gra mówi, czy świat jest w porządku (np. „4 kafli, 827,9 km torów”) i wypisuje uwagi. <b>Zapisz</b> tworzy plik <code>.wld</code>.</li>
+<li><b>Jedź po świecie</b> od razu uruchamia grę na tym świecie. <b>Zamknij</b> wraca do menu.</li>
 </ol>
 </div>
 </section>
