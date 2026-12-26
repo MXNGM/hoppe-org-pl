@@ -28,6 +28,8 @@ www.hoppe.org.pl\
     │   └── index.html    – pomoc
     ├── aktualnosci\
     │   └── index.html    – aktualności
+    ├── forum\
+    │   └── index.html    – forum (Discord, działy, rangi, zasady)
     ├── mapa\
     │   └── index.html    – mapa (plany torów)
     ├── zrzuty\
